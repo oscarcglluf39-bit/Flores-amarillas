@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f8ff; /* Un fondo suave */
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    overflow: hidden; /* Evita barras de desplazamiento no deseadas */
+}
+
+.container {
+    text-align: center;
+}
+
+.flower-container {
+    position: relative;
+    width: 200px; /* Tamaño inicial de la flor */
+    height: 200px;
+    margin: 0 auto;
+}
+
+#flower {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 3s ease-in-out; /* Transición para el crecimiento */
+}
+
+#message {
+    margin-top: 30px;
+    color: #ff69b4; /* Color de texto bonito */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+}
+
+#message.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hidden {
+    display: none;
+}
